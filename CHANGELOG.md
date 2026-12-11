@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.1](https://github.com/lmxrd/woodmouse/compare/v0.5.0...v0.5.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump cookie from 0.18.2 to 0.18.3 in /packages/backend ([#36](https://github.com/lmxrd/woodmouse/issues/36)) ([18e3b22](https://github.com/lmxrd/woodmouse/commit/18e3b22cb97dbb67df5d856a311f8b5259e46195))
+* **deps:** bump the dependencies group ([#32](https://github.com/lmxrd/woodmouse/issues/32)) ([83145be](https://github.com/lmxrd/woodmouse/commit/83145be079ad2e9987e7deb1b5cc946f5e09eee7))
+
 ## [0.5.0](https://github.com/lmxrd/woodmouse/compare/v0.4.0...v0.5.0) (2026-11-12)
 
 
