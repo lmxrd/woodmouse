@@ -13,7 +13,7 @@
 # An exact Alpine release, so the base changes only in a pull request
 # (Dependabot's, as fix(deps): a release follows). `apk upgrade` takes the
 # package fixes Alpine published since that release.
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 ARG TARGETARCH
 ARG BINARY=dist/woodmouse-linux-${TARGETARCH}
 RUN apk upgrade --no-cache \
